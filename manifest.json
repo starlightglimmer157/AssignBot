@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "ASSIGN-BOT",
+  "version": "1.5.0",
+  "description": "A personal, local assignment dashboard for IIIT Kottayam LMS.",
+  "minimum_chrome_version": "109",
+  "permissions": ["storage", "alarms", "notifications", "offscreen"],
+  "host_permissions": ["https://lmsug25.iiitkottayam.ac.in/*", "https://raw.githubusercontent.com/*"],
+  "icons": { "16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "action": { "default_title": "ASSIGN-BOT", "default_popup": "popup.html", "default_icon": { "16": "icons/icon16.png", "32": "icons/icon32.png" } },
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [{
+    "matches": ["https://lmsug25.iiitkottayam.ac.in/*"],
+    "js": ["date-utils.js", "content.js"],
+    "run_at": "document_idle"
+  }]
+}
