@@ -1,7 +1,7 @@
 'use strict';
 importScripts('date-utils.js');
 const ORIGIN = 'https://lmsug25.iiitkottayam.ac.in';
-const SEMESTER_CONFIG_URL = 'https://raw.githubusercontent.com/starlightglimmer157/assign-bot/main/semester-config.json';
+const SEMESTER_CONFIG_URL = 'https://raw.githubusercontent.com/starlightglimmer157/AssignBot/main/semester-config.json';
 const SEMESTER_CONFIG_MAX_AGE_MS = 6 * 60 * 60 * 1000;
 const SEMESTER_CONFIG_ALARM_MINUTES = 12 * 60;
 const TERM_START = '2026-07-20', TERM_END = '2026-11-11';

@@ -53,7 +53,7 @@ Edit `semester-config.json` in the repository root and commit it to `main`:
 }
 ```
 
-The extension downloads that file from `https://raw.githubusercontent.com/starlightglimmer157/assign-bot/main/semester-config.json`. It refreshes on install, on browser startup, every 12 hours, and when the popup opens if the cached copy is older than 6 hours. A valid update reaches every install automatically within about 12 hours; users do not need to reinstall or press anything.
+The extension downloads that file from `https://raw.githubusercontent.com/starlightglimmer157/AssignBot/main/semester-config.json`. It refreshes on install, on browser startup, every 12 hours, and when the popup opens if the cached copy is older than 6 hours. A valid update reaches every install automatically within about 12 hours; users do not need to reinstall or press anything.
 
 Rules:
 
